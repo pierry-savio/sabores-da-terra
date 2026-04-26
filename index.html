@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores das Terra</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!--FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!------------------------------------------->
+    <!--                HEADER                 -->
+    <!------------------------------------------->
+    <header>
+        <a href="#hero">
+            <div class="logo-text-container">
+                <img src="./img/logo.png" class="logotype" alt="logotipo">
+
+                <div class="text-container">
+                    <p class="title1">Sabores da Terra</p>
+                    <p class="title2">produtos naturais</p>
+                </div>
+            </div>
+        </a>
+
+        <nav>
+            <ul class="landscape-ul">
+                <a href="#hero">
+                    <li>INÍCIO</li>
+                </a>
+
+                <a href="#products">
+                    <li>PRODUTOS</li>
+                </a>
+
+                <a href="#about-us">
+                    <li>SOBRE NÓS</li>
+                </a>
+            </ul>
+            <div class="menu icon" onclick="menuSidebarF()"></div>
+        </nav>
+
+        <div class="menuSidebar-closed" id="menuSidebar">
+            <ul class="portrait-ul">
+                <a href="#hero">
+                    <li>INÍCIO</li>
+                </a>
+
+                <a href="#products">
+                    <li>PRODUTOS</li>
+                </a>
+
+                <a href="#about-us">
+                    <li>SOBRE NÓS</li>
+                </a>
+            </ul>
+        </div>
+    </header>
+
+    <!------------------------------------------->
+    <!--                 MAIN                  -->
+    <!------------------------------------------->
+    <main>
+        <!------------------------------------------->
+        <!--                 HERO                  -->
+        <!------------------------------------------->
+        <section class="hero" id="hero">
+            <div class="natural-organic">
+                <div class="plant icon"></div>
+                <p>100% NATURAL & ORGÂNICO</p>
+            </div>
+
+            <h1>O Melhor da <span class="highlight">Natureza</span> na Sua <span class="highlight">Mesa</span></h1>
+        
+            <p class="hero-paragraph">Produtos naturais selecionados com amor e cuidado, diretamente dos produtores para a sua saúde. Porque comer bem é um ato de amor-próprio.</p>
+        
+            <div class="buttons">
+                <button class="products-button">
+                    <a href="#products">Ver Produtos</a>
+                </button>
+
+                <button class="about-us-button">
+                    <a href="#about-us">Nossa Missão</a>
+                </button>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="status-container">
+                <!--200+ produtos naturais-->
+                <div class="status">
+                    <p class="status-p1">200+</p>
+                    <p class="status-p2">Produtos naturais</p>
+                </div>
+
+                <!--15k clientes satisfeitos-->
+                <div class="status">
+                    <p class="status-p1">15k</p>
+                    <p class="status-p2">Clientes satisfeitos</p>
+                </div>
+
+                <!--8 anos de história-->
+                <div class="status">
+                    <p class="status-p1">8</p>
+                    <p class="status-p2">Anos de história</p>
+                </div>
+            </div>
+        </section>
+        
+        <!------------------------------------------->
+        <!--               PRODUCTS                -->
+        <!------------------------------------------->
+        <section class="products" id="products">
+            <div class="title-paragraph-container">
+                <h2 class="products-title">Nossos Produtos</h2>
+                <p class="products-paragraph">Cada produto é escolhido com rigor: sabor, procedência e compromisso com sua saúde.</p>
+            </div>
+
+            <div class="filters">
+                <div class="filter select" id="all" onclick="applyFilter(0)">
+                    <p>Todos</p>
+                </div>
+
+                <div class="filter unselect" id="cereal" onclick="applyFilter(1)">
+                    <p>Graõs & Cereais</p>
+                </div>
+
+                <div class="filter unselect" id="sugar" onclick="applyFilter(2)">
+                    <p>Adoçantes</p>
+                </div>
+
+                <div class="filter unselect" id="oil" onclick="applyFilter(3)">
+                    <p>Óleos</p>
+                </div>
+
+                <div class="filter unselect" id="tea" onclick="applyFilter(4)">
+                    <p>Chás e Ervas</p>
+                </div>
+
+                <div class="filter unselect" id="suplement" onclick="applyFilter(5)">
+                    <p>Suplementos</p>
+                </div>
+            </div>
+
+            <div class="products-container">
+
+                <!--AMENDOIM-->
+                <div class="product">
+                    <img src="./img/products/amendoim.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">CEREAIS</p>
+                        <p class="product-name">Amendoim</p>
+                        <p class="product-paragraph">Amendoim cru, sem casca e sem adição de sal.</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$30,99 <span class="weight">/ 500g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--AVEIA-->
+                <div class="product">
+                    <img src="./img/products/aveia.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">CEREAIS</p>
+                        <p class="product-name">Aveia</p>
+                        <p class="product-paragraph">Amendoim cru, sem casca e sem adição de sal.</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$30,99 <span class="weight">/ 100g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--HOTERLÃ-->
+                <div class="product">
+                    <img src="./img/products/hortela.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">CHÁS & ERVAS</p>
+                        <p class="product-name">Hortelã</p>
+                        <p class="product-paragraph">Muito bom para chás e perda de peso.</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$1,99 <span class="weight">/ 200ml</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--MEL-->
+                <div class="product">
+                    <img src="./img/products/mel.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">ADOÇANTES</p>
+                        <p class="product-name">Mel</p>
+                        <p class="product-paragraph">Uma forma saudável de adoçar a vida.</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$89,99 <span class="weight">/ 900g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--CANELA-->
+                <div class="product">
+                    <img src="./img/products/canela.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">CHÁS & ERVAS</p>
+                        <p class="product-name">Canela</p>
+                        <p class="product-paragraph">Para tirar o amargo de qualquer coisa!</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$12,99 <span class="weight">/ 250g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--GRANOLA-->
+                <div class="product">
+                    <img src="./img/products/granola.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">CEREAIS</p>
+                        <p class="product-name">Granola</p>
+                        <p class="product-paragraph">Para acompanhar o café da manhã e os cereais.</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$5,99 <span class="weight">/ 50g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <!--CACAU-->
+                <div class="product">
+                    <img src="./img/products/cacau.jfif" class="product-image" alt="">
+                    <div class="product-information">
+                        <p class="product-type">GRÃOS & CEREAIS</p>
+                        <p class="product-name">Cacau</p>
+                        <p class="product-paragraph">Cacau 100% amargo sem adição de açucar</p>
+                    </div>
+                    <div class="price-buy">
+                        <p class="price">R$50,99 <span class="weight">/ 500g</span></p>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!------------------------------------------->
+        <!--               ABOUT US                -->
+        <!------------------------------------------->
+        <section class="about-us" id="about-us">
+
+            <div class="logo-texts">
+                <img src="./img/logo.png" class="logo" alt="logo">
+
+                <div class="texts">
+                    <h2>Sobre Nós</h2>
+
+                    <p>Nascemos em 2016 com uma missão simples: <strong>levar o poder da natureza</strong> 
+                        para o prato de cada família brasileira. Buscamos produtores comprometidos, de 
+                        perto e de longe, que compartilham nossos valores.
+                    </p>
+
+                    <p>Acreditamos que comer bem não precisa ser complicado — precisa ser verdadeiro. Por 
+                        isso, cada produto que chega às nossas prateleiras passa por criteriosa seleção de 
+                        origem, qualidade e impacto social.
+                    </p>
+                </div>
+            </div>
+
+            <div class="values-container">
+                <!--SUSTENTABILIDADE-->
+                <div class="value">
+                    <div class="icon-title">
+                        <img src="./img/plant.png" alt="">
+                        <h3>Sustentabilidade</h3>
+                    </div>
+                    <p>Priorizamos produtores com práticas agroecológicas.</p>
+                </div>
+
+                <!--COMÉRCIO JUSTO-->
+                <div class="value">
+                    <div class="icon-title">
+                        <img src="./img/handshake.png" alt="">
+                        <h3>Comércio Justo</h3>
+                    </div>
+                    <p>Valorizamos o trabalho de quem produz nossos alimentos.</p>
+                </div>
+
+                <!--RASTREABILIDADE-->
+                <div class="value">
+                    <div class="icon-title">
+                        <img src="./img/farm-truck.png" alt="">
+                        <h3>Rastreabilidade</h3>
+                    </div>
+                    <p>Sabemos de onde vem cada produto que vendemos.</p>
+                </div>
+
+                <!--SEM CONSERVANTES-->
+                <div class="value">
+                    <div class="icon-title">
+                        <img src="./img/heart.png" alt="">
+                        <h3>Sem Conservantes</h3>
+                    </div>
+                    <p>Zero aditivos artificiais em toda a nossa linha.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!------------------------------------------->
+    <!--                FOOTER                 -->
+    <!------------------------------------------->
+    <footer>
+        <p>&copy; 2026 Sabores da Terra. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

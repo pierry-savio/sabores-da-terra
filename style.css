@@ -1,0 +1,661 @@
+/*RESETS*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/*COLORS*/
+:root {
+  /* Marca principal */
+  --verde:            #2d5a27;
+  --verde-claro:      #4a7c3f;
+  --verde-suave:      #e8f0e4;
+
+  /* Terracota */
+  --terracota:        #b85c38;
+  --terracota-claro:  #d4795a;
+
+  /* Neutros */
+  --bege:             #f5f0e8;
+  --bege-escuro:      #e8ddc8;
+  --marrom:           #5c3d2e;
+  --creme:            #faf7f2;
+
+  /* Texto */
+  --texto:            #2c2416;
+  --texto-suave:      #6b5a47;
+
+  /* Fundos dos cards de produto */
+  --card-granola:     #e8f0e4;
+  --card-mel:         #fdf3e7;
+  --card-quinoa:      #f0e8f5;
+  --card-azeite:      #e8f3f8;
+  --card-hibisco:     #fff0ec;
+  --card-coco:        #f0f8e8;
+
+  /* Destaques */
+  --dourado:          #d4a76a;
+  --estrelas:         #e6a817;
+}
+
+body{
+    height: 100vh;
+
+    /*FONT*/
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+
+    /*BACKGROUND*/
+    background-image: url(./img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/*ICONS*/
+.icon {
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  width: 32px;
+  height: 32px;
+}
+
+/*LINE*/
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 60px 0 60px 0;
+}
+
+/*HIGHLIHTS*/
+span.highlight{
+    color: var(--estrelas);
+}
+
+/*weight*/
+span.weight{
+    color: var(--texto);
+    font-size: 15px;
+}
+
+/*LINKS*/
+a, button{
+    text-decoration: none;
+    color: white;
+}
+
+/*UL*/
+ul{
+    list-style-type: none;
+}
+
+/*
+=================================================
+HEADER
+=================================================
+*/
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+    background-color: var(--verde-suave);
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.5);
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+}
+
+header .menuSidebar-closed{
+    display: none;
+}
+
+header .menuSidebar-opened{
+    display: flex;
+    position: fixed;
+    background-color: rgba(0, 59, 1, 0.8);
+    border-radius: 0 0 0 20px;
+    right: 0%;
+    top: 56px;
+    width: 50%;
+    padding-bottom: 30px;
+}
+
+header .logotype{
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--verde-claro);
+    border-radius: 50%;
+}
+
+header .logo-text-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+header .text-container{
+    text-align: left;
+}
+
+header .text-container .title1{
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--verde);
+}
+
+header .text-container .title2{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dourado);
+    font-style: italic;
+}
+
+header .menu{
+    width: 40px;
+    -webkit-mask-image: url('./img/menu.png');
+    mask-image: url('./img/menu.png');
+    background-color: var(--verde);
+    cursor: pointer;
+}
+header ul li{
+    color: var(--verde);
+    cursor: pointer;
+}
+
+header ul li:hover{
+    text-decoration: underline;
+}
+
+header .landscape-ul{
+    display: none;
+    margin-right: 20px;
+    color: var(--verde);
+    display: none;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+header .portrait-ul{
+    display: none;
+    color: white;
+    padding: 1rem 0 0 1rem;
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+header .portrait-ul a li{
+    color: white;
+}
+
+@media (orientation: landscape){
+    header .menu{
+        display: none;
+    }
+
+    header .landscape-ul{
+        display: flex;
+    }
+}
+
+@media (orientation: portrait){
+    header .menu{
+        display: flex;
+    }
+
+    header .portrait-ul{
+        display: flex;
+    }
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*
+=================================================
+MAIN
+=================================================
+*/
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/*
+=================================================
+HERO
+=================================================
+*/
+main .hero{
+    padding: 0 2.5rem 0 2.5rem;
+}
+
+main .natural-organic{
+    color: rgba(255, 255, 255, 0.8);;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    width: 100%;
+    margin: auto;
+    max-width: 500px;
+    border-radius: 30px;
+    margin-top: 100px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+main .plant {
+    width: 40px;
+    -webkit-mask-image: url('./img/plant.png');
+    mask-image: url('./img/plant.png');
+    background-color: var(--bege-escuro);
+}
+
+main h1{
+    margin-top: 50px;
+    color: var(--bege);
+    text-align: center;
+}
+
+main .hero-paragraph{
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.7);;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@media (orientation: landscape){
+    main h1{
+        font-size: 60px;
+    }
+    
+    main .hero-paragraph{
+        font-size: 30px;
+    }
+}
+
+main .buttons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 50px;
+}
+
+main .buttons button{
+    width: 70%;
+    max-width: 500px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+main .buttons .products-button{
+    background-color: var(--terracota);
+    color: white;
+}
+
+main .buttons .products-button:hover{
+    background-color: var(--terracota-claro);
+}
+
+main .buttons .about-us-button{
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+main .buttons .about-us-button:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+main .status-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+main .status-container .status .status-p1{
+    font-size: 20px;
+    color: var(--bege);
+}
+
+main .status-container .status .status-p2{
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media (orientation: landscape){
+    main .status-container .status .status-p1{
+        font-size: 40px;
+    }
+
+    main .status-container .status .status-p2{
+        font-size: 24px;
+    } 
+}
+
+/*
+=================================================
+PRODUCTS
+=================================================
+*/
+main .products{
+    background-color: var(--bege);
+    width: 100%;
+    padding: 50px 2.5rem 50px 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main .title-paragraph-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+main .products-title{
+    color: var(--verde);
+}
+
+main .products-paragraph{
+    color: var(--texto);
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@media (orientation: landscape){
+    main .products-title{
+        font-size: 50px;
+    }
+
+    main .products-paragraph{
+        font-size: 25px;
+    }
+}
+
+main .filters{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+}
+
+@media (orientation: landscape) {
+	main .filters{
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+main .filter{
+    border: 1px solid var(--bege-escuro);
+    border-radius: 40px;
+    padding: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+main .unselect{
+    background-color: rgb(255, 255, 255);
+    color: var(--texto)
+}
+
+main .select{
+    background-color: var(--verde);
+    color: white;
+}
+
+main .filter:hover{
+    background-color: var(--verde);
+    color: white;
+}
+
+/*PRODUCTS CARDS*/
+main .products-container{
+    margin-top: 50px;
+
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 3rem;
+}
+
+@media (orientation: landscape) {
+	main .products-container{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+main .product{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 0px;
+    box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.5);
+    background-color: white;
+    overflow: hidden;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+main .product:hover{
+    transform: scale(1.02);
+}
+
+main .product-information{
+    padding: 1.5rem;
+}
+
+main .product-image{
+    width: 100%;
+    height: 100%;
+}
+
+main .product-type{
+    color: var(--terracota);
+}
+
+main .product-name{
+    margin: 10px 0 10px 0;
+    font-size: 25px;
+}
+
+main .product-paragraph{
+    font-size: 15px;
+    color: var(--texto);
+}
+
+main .price-buy{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0rem 1.5rem 1.5rem 1.5rem;
+}
+
+main .price-buy button{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--verde-suave);
+    color: var(--verde);
+    font-weight: 700;
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+main .price-buy button:hover{
+    background-color: var(--verde);
+    color: var(--verde-suave);
+}
+
+main .price{
+    font-size: 25px;
+}
+
+/*
+=================================================
+ABOUT US
+=================================================
+*/
+main .about-us{
+    padding: 50px 2.5rem 50px 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    color: var(--bege);
+}
+
+main .logo-texts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+main .texts{
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.6;
+    gap: 1rem;
+}
+
+main .texts p{
+    font-size: 30px;
+}
+
+main .texts h2{
+    font-size: 60px;
+}
+
+@media (orientation: portrait){
+    main .texts p{
+        font-size: 20px;
+    }
+
+    main .texts h2{
+        font-size: 40px;
+    }
+
+}
+
+@media (orientation: landscape){
+    main .logo-texts{
+        flex-direction: row;
+    }
+}
+
+main .about-us .logo{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+main .about-us .values-container{
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    width: 100%;
+    gap: 1.5rem;
+}
+
+@media (orientation: landscape){
+    main .about-us .values-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+main .about-us .value{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--verde-claro);
+    border-radius: 20px;
+    width: 100%;
+    padding: 15px;
+}
+
+main .about-us .value p{
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@media (orientation: landscape){
+    main .about-us .value p{
+        font-size: 20px;
+    }
+}
+
+main .about-us .value .icon-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--bege-escuro);
+
+}
+
+main .about-us .value img{
+    width: 30px;
+}
+
+/*
+=================================================
+FOOTER
+=================================================
+*/
+
+footer{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: var(--marrom);
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (orientation: landscape){
+    footer{
+        font-size: 15px;
+    }
+}
