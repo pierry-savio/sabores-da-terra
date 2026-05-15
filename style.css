@@ -3,6 +3,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
 }
 
 html{
@@ -111,7 +112,12 @@ header{
     display: flex;
     justify-content: space-between;
     padding: 0.5rem 2rem 0.5rem 2rem;
+
     background-color: var(--verde-suave);
+    background: rgba(232, 240, 228, 0.7);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px); /* Safari */
+
     box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.5);
     position: fixed;
     z-index: 1;
